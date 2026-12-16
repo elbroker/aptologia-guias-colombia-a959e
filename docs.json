@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: Colombia (398 estudios de Aptología)",
+ "description": "398 estudios abiertos de vivienda en Colombia (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-colombia-a959e"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
